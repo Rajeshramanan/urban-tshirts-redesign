@@ -1,77 +1,68 @@
 [
   {
-    "orderId": "UT-20260929-9959",
+    "orderId": "DEMO-0001",
     "customer": {
-      "name": "John Hon",
-      "phone": "(023) 555787",
-      "address": "40 88r1 Address\nCity, Mangan\nCountry: United"
+      "name": "Demo Customer 1",
+      "phone": "0000000000",
+      "address": "Demo Address 1 (not deliverable)"
     },
     "items": [
       {
-        "type": "single",
-        "id": "p1",
-        "name": "Goku Power Graphic Tee",
-        "price": 199,
-        "image": "/assets/goku.jpg",
-        "size": "L",
+        "type": "product",
+        "id": "DEMO-ITEM-1",
+        "name": "Demo Shirt 1",
+        "price": 125,
+        "image": "",
+        "size": "S",
         "qty": 1
       }
     ],
-    "amount": 204.5,
+    "amount": 125,
     "status": "PENDING",
-    "createdAt": "2026-09-29T12:45:56.743Z"
+    "createdAt": "2025-01-01T00:00:00.000Z"
   },
   {
-    "orderId": "UT-20260929-5743",
+    "orderId": "DEMO-0002",
     "customer": {
-      "name": "John Hon",
-      "phone": "(023) 555787",
-      "address": "40 88r1 Address\nCity, Mangan\nCountry: United"
+      "name": "Demo Customer 2",
+      "phone": "0000000000",
+      "address": "Demo Address 2 (not deliverable)"
     },
     "items": [
       {
-        "type": "single",
-        "id": "p1",
-        "name": "Goku Power Graphic Tee",
-        "price": 199,
-        "image": "/assets/goku.jpg",
-        "size": "L",
-        "qty": 1
-      }
-    ],
-    "amount": 204.5,
-    "status": "PENDING",
-    "createdAt": "2026-09-29T12:48:31.356Z"
-  },
-  {
-    "orderId": "UT-20260929-4319",
-    "customer": {
-      "name": "John Hon",
-      "phone": "(023) 555787",
-      "address": "40 88r1 Address\nCity, Mangan\nCountry: United"
-    },
-    "items": [
-      {
-        "type": "single",
-        "id": "p1",
-        "name": "Goku Power Graphic Tee",
-        "price": 199,
-        "image": "/assets/goku.jpg",
-        "size": "L",
-        "qty": 1
-      },
-      {
-        "type": "single",
-        "id": "p1",
-        "name": "Goku Power Graphic Tee",
-        "price": 199,
-        "image": "/assets/goku.jpg",
-        "size": "XL",
+        "type": "product",
+        "id": "DEMO-ITEM-2",
+        "name": "Demo Shirt 2",
+        "price": 150,
+        "image": "",
+        "size": "M",
         "qty": 2
       }
     ],
-    "amount": 602.5,
+    "amount": 300,
     "status": "PENDING",
-    "createdAt": "2026-09-29T13:00:03.764Z"
+    "createdAt": "2025-01-02T00:00:00.000Z"
+  },
+  {
+    "orderId": "DEMO-0003",
+    "customer": {
+      "name": "Demo Customer 3",
+      "phone": "0000000000",
+      "address": "Demo Address 3 (not deliverable)"
+    },
+    "items": [
+      {
+        "type": "product",
+        "id": "DEMO-ITEM-3",
+        "name": "Demo Shirt 3",
+        "price": 175,
+        "image": "",
+        "size": "L",
+        "qty": 3
+      }
+    ],
+    "amount": 525,
+    "status": "PENDING",
+    "createdAt": "2025-01-03T00:00:00.000Z"
   }
 ]
